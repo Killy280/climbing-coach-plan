@@ -1,7 +1,7 @@
 # climbing-coach-plan
 
-Exercise swaps for the Climbing Coach watch app. Exercises only, no personal data.
+Plan updates for the Climbing Coach watch app. Exercises only, no personal data.
 
-The watch reads `plan/swaps.json` with "Update plan". A Claude task writes that
-file after new equipment has been accepted on the web page. The training plan
-itself is inside the watch app.
+The watch reads `plan/index.json` with "Update plan", and then the changed
+sessions it lists. A Claude task writes these files after changes have been
+accepted on the web page. The original training plan is inside the watch app.
