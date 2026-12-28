@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28T01:34:19.858Z",
+  "version": "2026-12-28T20:33:47.558Z",
   "block": 1,
   "gym": {
     "Reverse Tyler Twist": {
@@ -35,5 +35,11 @@
       "remove": true
     }
   },
-  "sessions": {}
+  "sessions": {
+    "phase1-1-1a": {
+      "n": 15,
+      "sum": 1092,
+      "v": "my7qiyp2"
+    }
+  }
 }
